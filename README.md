@@ -1,12 +1,13 @@
 # Hi, I'm Akinnusi Semilore Anthony 👋
-Data Analyst with a background in Sales & Operations, passionate about turning raw data into actionable business insights.
+Business Analyst | Sales & Operations Specialist
+Passionate about optimizing business processes and driving revenue growth through data-driven strategy. I bridge the gap between complex data engineering and executive decision-making.
 ## 🔧 Technical Skills
-- Python (Pandas, Data Cleaning, Transformation)
-- PostgreSQL & SQL
-- Power BI (Dashboard Development)
-- Excel (Advanced Analysis & KPI Reporting)
+Business Intelligence: Power BI (Sales Forecasting, KPI Tracking, Trend Analysis)
+Data Strategy: Python (ETL Pipelines, Data Governance, Process Automation)
+Database Management: PostgreSQL (Relational Modeling, Data Integrity).
+Operational Excellence: Supply Chain Logistics Simulation, Discount Optimization. 
 ## 📊 Featured Projects
-- Sales Performance Analytics (Python + PostgreSQL + Power BI)
-- Operations Efficiency Dashboard (Excel)
+- National Sales & Logistics Optimization Pipeline (2021-2026).
+  Description: Developed an end-to-end solution to analyze regional market penetration across 16 states and simulated logistics lead times from a centralized Lagos hub
 ## 🎯 Career Focus
-Specializing in sales analytics, operational efficiency, and performance tracking using structured ETL processes and data visualization tools.
+Dedicated to improving organizational efficiency through Operational Analysis and Financial Modeling. I specialize in identifying bottlenecks in supply chains and optimizing sales strategies to protect profit margins.
